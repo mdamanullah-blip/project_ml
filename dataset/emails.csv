@@ -1,0 +1,36 @@
+text,label
+"Congratulations! You have won a $1000 gift card. Click here to claim now!",phishing
+"Dear user, your account has been suspended. Verify your details immediately at http://fake-bank.com",phishing
+"Your PayPal account is limited. Login here to restore access: http://paypal-secure-login.xyz",phishing
+"URGENT: Your bank account has been compromised. Click the link to secure it now!",phishing
+"You have been selected for a free iPhone. Provide your credit card to pay shipping only.",phishing
+"Win a luxury cruise! Limited time offer. Click here to register now for free!",phishing
+"Your password will expire in 24 hours. Click here to update: http://microsoft-update.xyz",phishing
+"ALERT: Suspicious activity detected on your account. Verify now or account will be deleted.",phishing
+"Claim your lottery prize of $500,000. Send your bank details to receive funds.",phishing
+"Your Netflix subscription has been cancelled. Update payment at http://netflix-billing.xyz",phishing
+"FREE entry to win a brand new car! Just fill in this form and claim your prize today.",spam
+"Make money fast! Work from home and earn $5000 per week. Limited spots available!",spam
+"Buy cheap medicines online! No prescription needed. Lowest prices guaranteed!",spam
+"HOT SINGLES in your area want to meet you! Click here now!",spam
+"Lose 30 pounds in 30 days! Our miracle pill is 100% guaranteed to work!",spam
+"Get rich quick with cryptocurrency! Invest $100 and earn $10000 in a week!",spam
+"Discount Viagra and Cialis online. No prescription required. Best prices!",spam
+"You are pre-approved for a $50000 loan! No credit check needed!",spam
+"Earn money by taking online surveys! $500 per hour from home!",spam
+"Best prices on designer watches! Rolex for $50! Limited stock!",spam
+"Hi John, just wanted to confirm our meeting tomorrow at 10 AM.",legitimate
+"Please find attached the project report for your review.",legitimate
+"Thank you for your purchase. Your order will be delivered in 3-5 business days.",legitimate
+"Reminder: Your dentist appointment is scheduled for next Monday at 2 PM.",legitimate
+"The team meeting has been moved to Thursday. Please update your calendars.",legitimate
+"Hi, I am sending you the notes from today's lecture as discussed.",legitimate
+"Your monthly bank statement is now available. Login to your account to view it.",legitimate
+"Happy Birthday! Wishing you a wonderful day filled with joy.",legitimate
+"Please review the attached document and share your feedback by Friday.",legitimate
+"Your flight booking is confirmed. Check-in opens 24 hours before departure.",legitimate
+"Hi team, please submit your weekly reports by end of day today.",legitimate
+"The library books you requested are now available for pickup.",legitimate
+"Your subscription has been renewed successfully. Thank you for staying with us.",legitimate
+"Invitation: Annual company picnic this Saturday. Please RSVP by Wednesday.",legitimate
+"Your job application has been received. We will contact you within 5 business days.",legitimate
